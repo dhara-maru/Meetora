@@ -54,7 +54,7 @@
 
 .modal-input:focus,
 .modal-textarea:focus {
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
 }
 
 .modal-textarea {
@@ -115,7 +115,7 @@
 }
 
 .modal-add-file-btn:hover {
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
   color: var(--text);
 }
 
@@ -151,7 +151,7 @@
   padding: 9px 18px;
   border-radius: 9px;
   border: none;
-  background: var(--blue);
+  background: var(--plum);
   color: #fff;
   font-size: 13.5px;
   font-weight: 600;
@@ -160,7 +160,7 @@
 }
 
 .modal-submit-btn:hover {
-  background: var(--blue-light);
+  background: var(--plum-light);
 }
 
 .modal-submit-btn:disabled {

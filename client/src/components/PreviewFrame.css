@@ -21,11 +21,11 @@
 
 .file-tab:hover {
   color: var(--text);
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
 }
 
 .file-tab.active {
-  background: var(--blue);
+  background: var(--plum);
   color: #fff;
-  border-color: var(--blue);
+  border-color: var(--plum);
 }

@@ -68,8 +68,8 @@
 }
 
 .docs-nav-item.active {
-  color: var(--blue);
-  background: var(--blue-dim);
+  color: var(--plum);
+  background: var(--plum-dim);
   font-weight: 600;
 }
 

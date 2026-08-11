@@ -15,7 +15,7 @@
 
 .mic-btn:hover {
   color: var(--text);
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
 }
 
 .mic-btn.listening {

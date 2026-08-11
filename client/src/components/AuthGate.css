@@ -11,8 +11,8 @@
 .auth-gate-aurora {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle 380px at 30% 20%, var(--blue-dim), transparent 70%),
-    radial-gradient(circle 320px at 75% 75%, rgba(156, 192, 255, 0.14), transparent 70%);
+  background: radial-gradient(circle 380px at 30% 20%, var(--plum-dim), transparent 70%),
+    radial-gradient(circle 320px at 75% 75%, rgba(211, 153, 204, 0.14), transparent 70%);
   animation: authAuroraDrift 14s ease-in-out infinite;
   pointer-events: none;
 }
@@ -71,7 +71,7 @@
 }
 
 .auth-gate-title .grad {
-  background: linear-gradient(90deg, var(--blue-light), #9cc0ff);
+  background: linear-gradient(90deg, var(--plum-light), #d399cc);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -110,7 +110,7 @@
 }
 
 .auth-gate-email-btn:hover {
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
   color: var(--text);
 }
 
@@ -155,7 +155,7 @@
 }
 
 .auth-gate-input:focus {
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
 }
 
 .auth-gate-field-error {
@@ -170,7 +170,7 @@
   padding: 11px 16px;
   border-radius: 999px;
   border: none;
-  background: var(--blue);
+  background: var(--plum);
   color: #fff;
   font-size: 14px;
   font-weight: 600;
@@ -181,7 +181,7 @@
 }
 
 .auth-gate-submit:hover {
-  background: var(--blue-light);
+  background: var(--plum-light);
 }
 
 .auth-gate-submit:disabled {
@@ -192,7 +192,7 @@
 .auth-gate-link {
   background: none;
   border: none;
-  color: var(--blue-light);
+  color: var(--plum-light);
   font-size: 13px;
   font-family: inherit;
   cursor: pointer;

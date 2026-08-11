@@ -9,7 +9,7 @@
   position: absolute;
   inset: -30%;
   border-radius: 50%;
-  background: radial-gradient(circle, var(--blue-dim) 0%, transparent 70%);
+  background: radial-gradient(circle, var(--plum-dim) 0%, transparent 70%);
   animation: animatedLogoGlow 2.4s ease-in-out infinite;
 }
 
@@ -20,7 +20,7 @@
 
 .animated-logo-ring-outer {
   inset: 0;
-  background: conic-gradient(from 0deg, transparent 0%, var(--blue-light) 30%, var(--blue) 50%, transparent 70%);
+  background: conic-gradient(from 0deg, transparent 0%, var(--plum-light) 30%, var(--plum) 50%, transparent 70%);
   animation: animatedLogoSpin 2.2s linear infinite;
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #fff calc(100% - 3px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #fff calc(100% - 3px));
@@ -28,7 +28,7 @@
 
 .animated-logo-ring-inner {
   inset: 14%;
-  background: conic-gradient(from 180deg, transparent 0%, #9cc0ff 25%, transparent 55%);
+  background: conic-gradient(from 180deg, transparent 0%, #d399cc 25%, transparent 55%);
   animation: animatedLogoSpinReverse 1.5s linear infinite;
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #fff calc(100% - 2px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #fff calc(100% - 2px));
@@ -48,8 +48,8 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--blue-light);
-  box-shadow: 0 0 8px var(--blue-light), 0 0 16px var(--blue-light);
+  background: var(--plum-light);
+  box-shadow: 0 0 8px var(--plum-light), 0 0 16px var(--plum-light);
   transform: translateX(-50%);
 }
 
@@ -59,7 +59,7 @@
   width: 48%;
   height: 48%;
   object-fit: contain;
-  filter: drop-shadow(0 0 10px var(--blue-dim));
+  filter: drop-shadow(0 0 10px var(--plum-dim));
   animation: animatedLogoPulse 1.8s ease-in-out infinite;
 }
 

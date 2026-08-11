@@ -3,9 +3,9 @@
 }
 
 :root {
-  --blue: #0057ff;
-  --blue-light: #3b82ff;
-  --blue-dim: rgba(0, 87, 255, 0.14);
+  --plum: #8e4585;
+  --plum-light: #bd67b3;
+  --plum-dim: rgba(142, 69, 133, 0.14);
   --radius: 14px;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
@@ -46,7 +46,7 @@
   --code-bg: #f4f5f9;
   --frame-bg: #eef0f5;
   --grid-line: rgba(20, 30, 60, 0.035);
-  --shadow-lg: 0 24px 60px rgba(0, 87, 255, 0.1), 0 2px 10px rgba(20, 21, 30, 0.05);
+  --shadow-lg: 0 24px 60px rgba(142, 69, 133, 0.1), 0 2px 10px rgba(20, 21, 30, 0.05);
 }
 
 html, body {
@@ -66,7 +66,7 @@ html, body {
 }
 
 ::selection {
-  background: var(--blue);
+  background: var(--plum);
   color: #fff;
 }
 

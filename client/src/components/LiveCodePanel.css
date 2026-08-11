@@ -54,8 +54,8 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--blue-light);
-  box-shadow: 0 0 8px var(--blue-light);
+  background: var(--plum-light);
+  box-shadow: 0 0 8px var(--plum-light);
   animation: liveCodePulse 1.2s ease-in-out infinite;
 }
 
@@ -86,7 +86,7 @@
   width: 7px;
   height: 14px;
   margin-left: 2px;
-  background: var(--blue-light);
+  background: var(--plum-light);
   vertical-align: text-bottom;
   animation: liveCodeBlink 0.9s steps(1) infinite;
 }

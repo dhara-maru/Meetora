@@ -173,7 +173,7 @@
 
 .settings-input:focus,
 .settings-textarea:focus {
-  border-color: var(--blue-light);
+  border-color: var(--plum-light);
 }
 
 .settings-textarea {
@@ -222,7 +222,7 @@
 }
 
 .settings-toggle.on {
-  background: var(--blue);
+  background: var(--plum);
 }
 
 .settings-toggle-knob {

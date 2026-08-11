@@ -839,7 +839,7 @@ function App() {
                       width: `${Math.min(100, Math.round((usage.count / usage.limit) * 100))}%`,
                       background:
                         usage.count / usage.limit < 0.5
-                          ? '#0057ff'
+                          ? '#8e4585'
                           : usage.count / usage.limit < 0.8
                           ? '#f5a623'
                           : '#ff4d4f',
@@ -1012,7 +1012,7 @@ function App() {
                       width: `${Math.min(100, Math.round((usage.count / usage.limit) * 100))}%`,
                       background:
                         usage.count / usage.limit < 0.5
-                          ? '#0057ff'
+                          ? '#8e4585'
                           : usage.count / usage.limit < 0.8
                           ? '#f5a623'
                           : '#ff4d4f',
