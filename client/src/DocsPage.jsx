@@ -48,21 +48,6 @@ const SECTIONS = [
     title: 'Light & dark mode',
     body: 'Use the sun and moon icon to switch between light and dark themes. Your choice is remembered the next time you open Meetora.',
   },
-  {
-    id: 'shortcuts',
-    title: 'Keyboard shortcuts',
-    body: 'Press Enter in the prompt box to submit. Use Shift+Enter to add a line break without submitting, if your description needs multiple lines.',
-  },
-  {
-    id: 'faq',
-    title: 'FAQ & troubleshooting',
-    body: 'Why did my build fail? Usually a rate limit or a temporary model issue — the chat log will show the specific error message. Can I export the code? Switch to the Code tab in the workspace to view and copy the raw HTML. Why don’t I see the onboarding questions again? They only run once per account; you can still update how you found us later by asking support to reset it.',
-  },
-  {
-    id: 'about',
-    title: 'About Meetora',
-    body: 'Meetora is built by Dhara M. This section is intentionally short — it only states what’s verified, rather than filling in team bios or company history that haven’t been confirmed. If you’d like a fuller About page here, share the exact copy you want and it’ll be added.',
-  },
 ];
 
 function DocsPage({ onBack, theme, toggleTheme, logoSrc }) {
