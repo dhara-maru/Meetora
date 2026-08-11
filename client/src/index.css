@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #0057ff;
+  --blue-light: #3b82ff;
+  --blue-dim: rgba(0, 87, 255, 0.14);
+  --radius: 14px;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --chat-font: var(--sans);
+}
+
+/* Explicit "reduce motion" preference from Settings — covers the app's
+   continuous/looping CSS animations (particles, pulses, spinners). One-time
+   entrance transitions driven by framer-motion are a separate mechanism and
+   aren't affected by this attribute. */
+[data-reduced-motion='true'] * {
+  animation: none !important;
+}
+[data-theme='dark'] {
+  --bg: #141519;
+  --panel: #1b1d23;
+  --panel-2: #20222a;
+  --border: #2a2d38;
+  --text: #e9eaf0;
+  --text-dim: #8b8fa3;
+  --text-faint: #565a6b;
+  --code-text: #c7d0e6;
+  --code-bg: #17181d;
+  --frame-bg: #121215;
+  --grid-line: rgba(255, 255, 255, 0.025);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='light'] {
+  --bg: #fbfcfe;
+  --panel: #ffffff;
+  --panel-2: #f2f4f8;
+  --border: #e5e8f0;
+  --text: #14151a;
+  --text-dim: #63677a;
+  --text-faint: #a4a8ba;
+  --code-text: #1c1f2b;
+  --code-bg: #f4f5f9;
+  --frame-bg: #eef0f5;
+  --grid-line: rgba(20, 30, 60, 0.035);
+  --shadow-lg: 0 24px 60px rgba(0, 87, 255, 0.1), 0 2px 10px rgba(20, 21, 30, 0.05);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100svh;
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--blue);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #262a38;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33384a;
+}
+
+button {
+  font-family: inherit;
+}
+
+textarea {
+  font-family: inherit;
+}

@@ -1,0 +1,122 @@
+.projects-panel {
+  flex: 0 0 auto;
+  width: 0;
+  height: 100%;
+  overflow: hidden;
+  transition: width 0.28s ease;
+}
+
+.projects-panel.open {
+  width: 340px;
+  box-shadow: var(--shadow-lg);
+}
+
+.projects-panel-inner {
+  width: 340px;
+  height: 100%;
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.projects-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.projects-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.projects-new-btn {
+  background: var(--blue-dim);
+  border: 1px solid rgba(0, 87, 255, 0.4);
+  color: var(--blue-light);
+  font-size: 12.5px;
+  font-weight: 600;
+  font-family: inherit;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.projects-new-btn:hover {
+  background: rgba(0, 87, 255, 0.22);
+}
+
+.projects-panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+}
+
+.projects-empty {
+  color: var(--text-faint);
+  font-size: 13.5px;
+  padding: 20px 6px;
+  line-height: 1.6;
+}
+
+.project-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9px;
+  padding: 2px;
+}
+
+.project-item:hover {
+  background: var(--panel-2);
+}
+
+.project-item-main {
+  flex: 1;
+  padding: 9px 8px;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.project-item-name {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.project-item-meta {
+  font-size: 11.5px;
+  color: var(--text-faint);
+  margin-top: 2px;
+}
+
+.project-item-delete {
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.project-item:hover .project-item-delete {
+  opacity: 1;
+}
+
+.project-item-delete:hover {
+  color: #ff4d4f;
+  background: var(--panel-2);
+}
